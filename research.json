@@ -1,0 +1,142 @@
+{
+ "business": "Bismillah Bakers",
+ "city": "Badin, Sindh, Pakistan",
+ "design": {
+  "archetype": "Bold brutalist type",
+  "colours": "Paper white #FFFFFF, ink #141210, jam red #C8102E, mustard #F2B705 (small highlights only), pistachio green #2F6B3A. No orange UI accents.",
+  "fonts": "Racing Sans One 400 (display) + Space Mono 400/700/italic (body) — both verified 0 hits in design-log.json; self-hosted latin woff2 in fonts/"
+ },
+ "facts": {
+  "address_primary": "Bypass Road (Karachi Road), Badin 72200, Sindh, Pakistan",
+  "address_variant": "Near Bismillah Bakers, Karachi Road, Badin (branches.pk Easypaisa listing wording — same road, recorded as variant)",
+  "category": "Bakery",
+  "city_context": "Badin is described as Sindh's sugar town (trek.pk Badin guide)",
+  "coordinates": {
+   "lat": 24.657154,
+   "lng": 68.835231
+  },
+  "facebook": "http://www.facebook.com/B.BakersBadin",
+  "facebook_followers": 1626,
+  "facebook_handle": "@B.BakersBadin",
+  "hours": "6:00 AM - 12:00 AM, every day (Sunday-Saturday)",
+  "hours_note": "18 hours open daily, 7 days a week",
+  "name": "Bismillah Bakers",
+  "phone": "+92 301 208 4555",
+  "phone_tel": "+923012084555",
+  "rating": 4.1,
+  "rating_source": "trek.pk, from the Google Business Profile",
+  "review_count": 471,
+  "website": "None — the Facebook page is the listed website. No own domain, no business.site, no Google Sites page, no ordering app found.",
+  "whatsapp": "https://wa.me/923012084555"
+ },
+ "flags": {
+  "address_wording": "Facebook place data says 'Bypass Road'; branches.pk says 'Near Bismillah Bakers Karachi Road Badin' — Bypass Road used as primary, variant recorded.",
+  "do_not_confuse": [
+   "Bismillah Bakers and Sweets, Ghotki (+92 307 8838467) — different business",
+   "Bismillah Bakers, Sweets Nimko & Snacks, Shah Faisal Town Karachi (+92 345 2284966) — different business",
+   "Bismillah Sweets & Bakers, Sargodha / Toba Tek Singh / Skardu / Birmingham — different businesses"
+  ],
+  "rating_count_conflict": "trek.pk/Google 4.1/471 vs poidata 4.0/431 (different dataset) — quote trek.pk 4.1/471 only.",
+  "website_check": "VERIFIED 2026-12-11 before building: Google listing's Website link target is the Facebook page http://www.facebook.com/B.BakersBadin — no own domain. No disqualification."
+ },
+ "images": {
+  "collision_check": "Full-text grep of every candidate ID over the whole ~/workspace/pakistani-demos/design-log.json (111 entries) — 0 hits for all 20 final IDs. Also checked against the Day 37 Daska bakery sibling's 22 IDs (no overlap) and the Day 38 Talagang bakery sibling is a different trade angle (bakery+fast food+ice cream) with no shared images.",
+  "count": 20,
+  "ids": [
+   "pexels:3639538",
+   "pexels:1387070",
+   "pexels:3082785",
+   "pexels:38456849",
+   "pexels:16157286",
+   "pexels:19651140",
+   "pexels:10360611",
+   "pexels:1983592",
+   "pexels:36355419",
+   "pexels:39852198",
+   "pexels:29098326",
+   "pexels:11413390",
+   "pexels:36673629",
+   "pexels:20505049",
+   "pexels:10507819",
+   "pexels:11288937",
+   "pexels:38597841",
+   "pexels:30510114",
+   "pexels:7966005",
+   "pexels:1775033"
+  ],
+  "rejected_after_viewing": [
+   "pexels:461060 — collision (1 hit in design-log.json)",
+   "pexels:564883 — collision (1 hit in design-log.json)",
+   "pexels:35228372, pexels:3341067, pexels:17057406, pexels:10481790, pexels:27165963, pexels:3789032, pexels:5691261, pexels:7966511, pexels:19036040, pexels:18613262, pexels:17712832, pexels:17869890, pexels:17365318, pexels:39240989, pexels:40918274, pexels:28378968, pexels:31972322, pexels:1236680 — collisions (1 hit each in design-log.json)",
+   "pexels:1387075 — used by Day 37 sibling New Broadway Sweets & Bakers Daska",
+   "pexels:39852736 — used by Day 37 sibling New Broadway Sweets & Bakers Daska (jalebi); replaced with pexels:39852198 (different jalebi shot, 0 hits)",
+   "pexels:41466138 — bakery display case with legible Korean-won price tags ('3 FOR 100K') — wrong currency/context for Badin",
+   "pexels:31132630 — lemon bars/brownie with legible $4.75 price tags — wrong currency",
+   "pexels:29793110 — bakery window with legible 'BAKKEN & BIKKEN' Dutch branding",
+   "pexels:38959004 — storefront with legible 'KUMBASAR Artisan Bakery' branding",
+   "pexels:5878305 — butter-cookie tin with legible 'UTSAV' brand name",
+   "pexels:25049506 — reads as a candy shop, not a bakery counter",
+   "pexels:7375283 — snack bowl photographed over a stream — odd setting",
+   "pexels:9866784 — weak/dark shot, adds nothing",
+   "pexels:27497012 — strawberry cake squares: WebP at 1600px would not compress under 250 KB (482 KB at q50); dropped from the final set (sweets card uses pexels:29098326 chocolate-nut desserts instead, 0 hits, viewed)"
+  ],
+  "source": "Pexels (free licence). All 20 downloaded and VIEWED for actual subject vs trade."
+ },
+ "menu": {
+  "item_list": "NOT VERIFIED — the Badin shop's own item list was not surfaced by the hunt or by this builder's searches. The site's menu board is CATEGORY-LEVEL ONLY (cakes / sweets / nimko & snacks with generic category descriptions). No specific cake flavours, sweet varieties, nimko mixes or prices are named anywhere on the site. 'Prices on request' appears once, in the menu board section.",
+  "prices": "No item-level prices verified — none published.",
+  "verified_categories": [
+   "Cakes",
+   "Sweets",
+   "Nimko & snacks"
+  ]
+ },
+ "not_verified": [
+  "No item-level menu (flavours, sweet varieties, nimko mixes) — category-level only",
+  "No verbatim customer reviews — no testimonials quoted",
+  "No prices — 'Prices on request' once",
+  "No delivery information — site tells visitors to call the shop to ask",
+  "No year founded / owner / staff names — none claimed",
+  "No real logo found — clean text wordmark used, no invented logo",
+  "No seating/dine-in information — none claimed"
+ ],
+ "review_themes": {
+  "approach": "No quoted testimonials on the site. The 'Why Badin chooses Bismillah' section is built ONLY from verified facts (4.1 from 471 Google reviews; 6:00 AM-midnight hours, 7 days; three counters under one roof; Bypass Road location; 1,626 Facebook followers). No review themes are claimed.",
+  "status": "NO REVIEW TEXT RETRIEVABLE for the Badin shop. Three targeted web searches (2026-12-11) surfaced no verbatim Google review text for Bismillah Bakers Badin; Google Maps reviews are not accessible via public search/fetch. Review text found for other same-name bakeries (Ghotki, Toba Tek Singh, Birmingham) was REJECTED as different businesses.",
+  "themes_from_verified_facts_only": [
+   "Rated 4.1 by 471 Google reviewers — Badin's best-reviewed bakery in the hunt",
+   "Open 6:00 AM to midnight, every day — early-morning bread and late-evening sweets",
+   "Three counters under one roof — cakes, sweets, nimko & snacks",
+   "On Bypass Road (Karachi Road), the main road through Badin",
+   "A Facebook community of 1,626 followers"
+  ]
+ },
+ "slug": "bismillah-bakers-badin-mockup",
+ "sources": [
+  {
+   "fact": "Rating 4.1 / 471 reviews; phone +92 301 208 4555",
+   "url": "https://trek.pk/listings/badin/restaurants"
+  },
+  {
+   "fact": "Badin guide listing Bismillah Bakers 4.1 (471); Badin = Sindh's sugar town",
+   "url": "https://trek.pk/places/badin"
+  },
+  {
+   "fact": "Address Bypass Road, Badin; phone +92 301 208 4555; hours 6:00 AM-12:00 AM daily; website = Facebook page; coordinates 24.657154, 68.835231",
+   "url": "http://www.facebook.com/B.BakersBadin"
+  },
+  {
+   "fact": "Facebook page BBakers (@B.BakersBadin), professional account, 1,626 followers",
+   "url": "https://facebook.com/B.BakersBadin"
+  },
+  {
+   "fact": "Address variant 'Near Bismillah Bakers Karachi Road Badin' (Easypaisa shop listing)",
+   "url": "https://branches.pk/branch-detail/Easypaisa-Shop-Bismillah-Bakers-Karachi-Road-Badin-"
+  },
+  {
+   "fact": "Conflicting older dataset: 4.0 / 431 reviews — NOT used; trek.pk figure quoted only",
+   "url": "https://poidata.io/report/bakery/pakistan/badin"
+  }
+ ],
+ "trade": "Bakery (cakes, sweets, nimko & snacks)"
+}
